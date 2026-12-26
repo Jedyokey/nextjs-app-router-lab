@@ -24,7 +24,7 @@ export default function ArcaniContentFactoryPage() {
             <ul>
                 <li>reads public statistics of recent videos in the crime and mystery genre through the YouTube Data API, to see which story formats are popular;</li>
                 <li>turns those patterns into ideas for new, original stories;</li>
-                <li>sends a weekly ideas email from our own Gmail address to members of our team;</li>
+                <li>sends a weekly ideas email from our own Gmail address to members of our team, and reads the episode scripts our team emails to that address;</li>
                 <li>prepares our own videos, titles, descriptions and thumbnails, and will upload them to our own YouTube channel.</li>
             </ul>
             <p>

@@ -4,7 +4,7 @@ import Link from "next/link"
 const LOGO = "https://res.cloudinary.com/dip0otvct/image/upload/v1798114650/brand/arcani_content_factory_icon.png"
 
 export const ACF_EMAIL = "arcanicontentfactory@gmail.com"
-export const ACF_UPDATED = "25 December 2026"
+export const ACF_UPDATED = "26 December 2026"
 
 export function AcfPage({
     title,
