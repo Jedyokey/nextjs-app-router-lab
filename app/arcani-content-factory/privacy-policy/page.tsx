@@ -34,8 +34,9 @@ export default function ArcaniPrivacyPolicyPage() {
                     the videos, titles, descriptions and thumbnails we upload to it.
                 </li>
                 <li>
-                    <strong>Our own Gmail account:</strong> the Tool uses our Gmail account only to send emails to members of our team. It does
-                    not read, analyse or store the contents of our inbox.
+                    <strong>Our own Gmail account:</strong> the Tool sends emails to members of our team. It reads only the emails that team
+                    members send to our address with &quot;SCRIPT&quot; in the subject, to take in their episode scripts. It does not read, analyse
+                    or store any other email in our inbox.
                 </li>
             </ul>
             <p>The Tool does not access the accounts or personal data of YouTube viewers or any other Google users.</p>
@@ -43,7 +44,7 @@ export default function ArcaniPrivacyPolicyPage() {
             <h2>3. How we use the information</h2>
             <ul>
                 <li>to see which kinds of crime and mystery stories are popular, so we can write original stories of our own;</li>
-                <li>to send our team a weekly email with story ideas;</li>
+                <li>to send our team a weekly email with story ideas, and to receive our team&apos;s episode scripts so characters and places stay consistent across our videos;</li>
                 <li>to publish and manage videos on our own YouTube channel.</li>
             </ul>
             <p>We do not sell any information, use it for advertising, or build profiles of people.</p>
